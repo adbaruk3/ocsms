@@ -7,6 +7,7 @@
 - **Frontend**: React 18, React Router 6, Axios, Bootstrap 5
 - **Backend**: Node.js, Express.js, JWT
 - **Database**: MySQL 8
+- frontend
 
 ---
 
